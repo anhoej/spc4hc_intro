@@ -114,21 +114,23 @@ To prepare for and consolidate your learning, please complete the assignments af
 
 ### Day 1
 
-1. Get R (&ge; 4.6.2) and RStudio (&ge; 2026.10.1) up and running on your PC (see [installation guide](https://youtu.be/orjLGFmx6l4)), and check that everything works by running: `plot(rnorm(24), type = 'o')`
+1. Install R (&ge; 4.6.2) and RStudio (&ge; 2026.10.1) on your PC and check that everything works by running: `plot(rnorm(24), type = 'o')`. If in doubt, this [installation guide](https://youtu.be/orjLGFmx6l4) might be helpful.
+
+1. Download the course repository from https://github.com/anhoej/spc4hc_intro by clicking '<> code' &rarr; 'Download ZIP'. Unzip the downloaded file to a separate folder, preserving the directory structure.
 
 ### Day 2
 
-1. Download the course GitHub repository: https://github.com/anhoej/spc4hc_intro. 
+1. Create a [tidy](https://r4ds.hadley.nz/data-tidy.html) dataset from your own data, containing 20–30 records and 2–3 variables (e.g. date, numerator and denominator). Save the dataset as a CSV file and test importing it using `read.csv()`.
 
-1. With the [...] dataset, create a run chart and one of each I, C, U and P control charts using the `spc()` function.
+1. Using your dataset, create a run chart and a suitable control chart with the `spc()` function.
 
 1. Install the [`qicharts2`](https://anhoej.github.io/qicharts2/) package (&ge; 0.8.1) and check that it works with this command: `qicharts2::qic(rnorm(24))`.
 
 ### Day 3
 
-1. With the [...] dataset and using `qicharts2`, construct one or more examples of each of the Magnificent Seven SPC charts.
+1. With the 'robson1_births' dataset and using `qicharts2`, construct one or more examples of each of the Magnificent Seven SPC charts.
 
-1. Construct a one-way faceted SPC chart from the [...] data.
+1. Construct a one-way faceted chart of 'weight' stratified by 'sex'.
 
 ### Day 4
 
@@ -138,14 +140,14 @@ To prepare for and consolidate your learning, please complete the assignments af
 
 All times are approximate.
 
-* 13:30 - 13:55 Session 1
-* 13:55 - 14:00 Break
-* 14:00 - 14:25 Session 2
-* 14:25 - 14:30 Break 
-* 14:30 - 14:55 Session 3
-* 14:55 - 15:15 Break
-* 15:15 - 15:40 Session 4
-* 15:40 - 15:45 Break
-* 15:45 - 16:10 Session 5
-* 16:10 - 16:15 Break
-* 16:15 - 16:45 Recap, Q&A and assignments
+* 13:20 - 13:45 Session 1
+* 13:45 - 13:50 Break
+* 13:50 - 14:15 Session 2
+* 14:15 - 14:20 Break
+* 14:20 - 14:45 Session 3
+* 14:45 - 15:05 Break
+* 15:05 - 15:30 Session 4
+* 15:30 - 15:35 Break
+* 15:35 - 16:00 Session 5
+* 16:00 - 16:05 Break
+* 16:05 - 16:35 Recap, Q&A and assignments

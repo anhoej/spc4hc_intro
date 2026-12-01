@@ -490,18 +490,24 @@ assignments after each course day:</p>
 <div id="day-1" class="section level3">
 <h3>Day 1</h3>
 <ol style="list-style-type: decimal">
-<li>Get R (≥ 4.6.2) and RStudio (≥ 2026.10.1) up and running on your PC
-(see <a href="https://youtu.be/orjLGFmx6l4">installation guide</a>), and
+<li><p>Install R (≥ 4.6.2) and RStudio (≥ 2026.10.1) on your PC and
 check that everything works by running:
-<code>plot(rnorm(24), type = &#39;o&#39;)</code></li>
+<code>plot(rnorm(24), type = &#39;o&#39;)</code>. If in doubt, this <a href="https://youtu.be/orjLGFmx6l4">installation guide</a> might be
+helpful.</p></li>
+<li><p>Download the course repository from <a href="https://github.com/anhoej/spc4hc_intro" class="uri">https://github.com/anhoej/spc4hc_intro</a> by clicking
+‘&lt;&gt; code’ → ‘Download ZIP’. Unzip the downloaded file to a
+separate folder, preserving the directory structure.</p></li>
 </ol>
 </div>
 <div id="day-2" class="section level3">
 <h3>Day 2</h3>
 <ol style="list-style-type: decimal">
-<li><p>Download the course GitHub repository: <a href="https://github.com/anhoej/spc4hc_intro" class="uri">https://github.com/anhoej/spc4hc_intro</a>.</p></li>
-<li><p>With the […] dataset, create a run chart and one of each I, C, U
-and P control charts using the <code>spc()</code> function.</p></li>
+<li><p>Create a <a href="https://r4ds.hadley.nz/data-tidy.html">tidy</a>
+dataset from your own data, containing 20–30 records and 2–3 variables
+(e.g. date, numerator and denominator). Save the dataset as a CSV file
+and test importing it using <code>read.csv()</code>.</p></li>
+<li><p>Using your dataset, create a run chart and a suitable control
+chart with the <code>spc()</code> function.</p></li>
 <li><p>Install the <a href="https://anhoej.github.io/qicharts2/"><code>qicharts2</code></a>
 package (≥ 0.8.1) and check that it works with this command:
 <code>qicharts2::qic(rnorm(24))</code>.</p></li>
@@ -510,10 +516,11 @@ package (≥ 0.8.1) and check that it works with this command:
 <div id="day-3" class="section level3">
 <h3>Day 3</h3>
 <ol style="list-style-type: decimal">
-<li><p>With the […] dataset and using <code>qicharts2</code>, construct
-one or more examples of each of the Magnificent Seven SPC
-charts.</p></li>
-<li><p>Construct a one-way faceted SPC chart from the […] data.</p></li>
+<li><p>With the ‘robson1_births’ dataset and using
+<code>qicharts2</code>, construct one or more examples of each of the
+Magnificent Seven SPC charts.</p></li>
+<li><p>Construct a one-way faceted chart of ‘weight’ stratified by
+‘sex’.</p></li>
 </ol>
 </div>
 <div id="day-4" class="section level3">
@@ -527,17 +534,17 @@ charts.</p></li>
 <h2>Daily programme</h2>
 <p>All times are approximate.</p>
 <ul>
-<li>13:30 - 13:55 Session 1</li>
-<li>13:55 - 14:00 Break</li>
-<li>14:00 - 14:25 Session 2</li>
-<li>14:25 - 14:30 Break</li>
-<li>14:30 - 14:55 Session 3</li>
-<li>14:55 - 15:15 Break</li>
-<li>15:15 - 15:40 Session 4</li>
-<li>15:40 - 15:45 Break</li>
-<li>15:45 - 16:10 Session 5</li>
-<li>16:10 - 16:15 Break</li>
-<li>16:15 - 16:45 Recap, Q&amp;A and assignments</li>
+<li>13:20 - 13:45 Session 1</li>
+<li>13:45 - 13:50 Break</li>
+<li>13:50 - 14:15 Session 2</li>
+<li>14:15 - 14:20 Break</li>
+<li>14:20 - 14:45 Session 3</li>
+<li>14:45 - 15:05 Break</li>
+<li>15:05 - 15:30 Session 4</li>
+<li>15:30 - 15:35 Break</li>
+<li>15:35 - 16:00 Session 5</li>
+<li>16:00 - 16:05 Break</li>
+<li>16:05 - 16:35 Recap, Q&amp;A and assignments</li>
 </ul>
 </div>
 </div>
