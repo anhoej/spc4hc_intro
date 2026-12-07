@@ -89,7 +89,7 @@ All days from 13:30 to 16:45 UK time
 
 ## Course Preparation
 
-* Essential R knowledge:
+* Essential R knowledge (covered by Roger Peng (2022) [R Programming for Data Science](https://bookdown.org/rdpeng/rprogdatascience/) -- chapters 1-5, 9-11, 14):
   - data types (numbers, characters, dates)
   - data structures (vectors, lists, data frames)
   - functions and documentation
@@ -101,12 +101,14 @@ All days from 13:30 to 16:45 UK time
   - [R](https://www.r-project.org/) (&ge; 4.6.2)
   - [RStudio](https://docs.posit.co/ide/user/download.html) (&ge; 2026.10.1)
 
-* Recommended reading (The White Book).
+* Recommended reading:
   - Anhøj & Mohammed (2026) [Mastering Statistical Process Control Charts in Healthcare](https://spc4hc.org/book/).
+  - Roger Peng (2022) [R Programming for Data Science](https://bookdown.org/rdpeng/rprogdatascience/).
+  -  Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund [R for Data Science](https://r4ds.hadley.nz/).
   
 * Further resources: 
-  - SPC for Healthcare website: https://spc4hc.org
-  - Course materials including datasets and R code are available at: https://github.com/anhoej/spc4hc_intro
+  - SPC for Healthcare website: https://spc4hc.org.
+  - Course materials including datasets and R code are available at: https://github.com/anhoej/spc4hc_intro.
 
 ## Home Assignments
 
